@@ -144,17 +144,13 @@ blockquote { font-size: 0.78em; margin: 0.5em 0; padding: 0.2em 0.8em; }
 pre { font-size: 0.7em; }
 section.compact { font-size: 26px; }
 section.compact img { display: block; margin: 0.3em auto; }
-;" data-marpit-pagination-total="13" data-size="16:9">
-<p><span class="kicker">El DOF</span></p>
-<h2 id="el-dof-publica-la-ley-encontrarla-sigue-siendo-dif%C3%ADcil">El DOF publica la ley. Encontrarla sigue siendo difícil</h2>
-<ul>
-<li><strong>Registro oficial</strong> — leyes, decretos, reglamentos, acuerdos y normas desde 1930</li>
-<li><strong>El problema</strong> — información pública, pero repartida entre años, formatos y dependencias</li>
-<li><strong>Pregunta ciudadana</strong> — <em>&quot;¿Qué permisos necesito para abrir un restaurante en Guadalajara?&quot;</em></li>
-</ul>
-<p><strong>La respuesta existe. Está repartida.</strong></p>
-<p>Nuestra misión: preguntas naturales, respuestas con citas verificables.</p>
-<p><code>dof-rag = buscar · leer · citar</code></p>
+;" data-marpit-pagination-total="12" data-size="16:9">
+<p><span class="kicker">Recap · Capítulo 1</span></p>
+<h2 id="rag-en-60-segundos-buscar-antes-de-responder">RAG en 60 segundos: buscar antes de responder</h2>
+<p><strong>DOF</strong> (fuentes) → <strong>Markdown</strong> (texto limpio) → <strong>Chunks</strong> (pasajes) → <strong>Retriever</strong> (top-k) → <strong>LLM</strong> (respuesta citada)</p>
+<blockquote>
+<p>RAG = retrieval + generación: el modelo recibe evidencia, no todo el archivo.</p>
+</blockquote>
 <footer>DOF–RAG · PyLatam 2026</footer>
 </section>
 </foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="3" data-paginate="true" data-footer="DOF–RAG · PyLatam 2026" data-theme="default" data-style="section {
@@ -221,32 +217,16 @@ blockquote { font-size: 0.78em; margin: 0.5em 0; padding: 0.2em 0.8em; }
 pre { font-size: 0.7em; }
 section.compact { font-size: 26px; }
 section.compact img { display: block; margin: 0.3em auto; }
-;" data-marpit-pagination-total="13" data-size="16:9">
-<p><span class="kicker">La escala</span></p>
-<h2 id="el-prototipo-dej%C3%B3-de-caber">El prototipo dejó de caber</h2>
-<p>La pregunta cambió de <em>&quot;¿funciona?&quot;</em> a <em>&quot;¿podemos verificarlo a escala?&quot;</em></p>
-<table>
-<thead>
-<tr>
-<th></th>
-<th></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>657,867</strong></td>
-<td>documentos Word convertidos e incorporados al corpus</td>
-</tr>
-<tr>
-<td><strong>6.73 M</strong></td>
-<td>chunks reconstruibles e indexables</td>
-</tr>
-<tr>
-<td><strong>42</strong></td>
-<td>preguntas curadas en Eval v4, con evidencia de referencia</td>
-</tr>
-</tbody>
-</table>
+;" data-marpit-pagination-total="12" data-size="16:9">
+<p><span class="kicker">El DOF</span></p>
+<h2 id="el-dof-publica-la-ley-encontrarla-sigue-siendo-dif%C3%ADcil">El DOF publica la ley. Encontrarla sigue siendo difícil</h2>
+<ul>
+<li><strong>Registro oficial</strong> — leyes, decretos, reglamentos, acuerdos y normas desde 1930</li>
+<li><strong>El problema</strong> — información pública, pero repartida entre años, formatos y dependencias</li>
+<li><strong>Pregunta ciudadana</strong> — <em>&quot;¿Qué permisos necesito para abrir un restaurante en Guadalajara?&quot;</em></li>
+</ul>
+<p><strong>La respuesta existe. Está repartida.</strong></p>
+<p>Nuestra misión: preguntas naturales, respuestas con citas verificables.</p>
 <footer>DOF–RAG · PyLatam 2026</footer>
 </section>
 </foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="4" data-paginate="true" data-footer="DOF–RAG · PyLatam 2026" data-theme="default" data-style="section {
@@ -313,13 +293,16 @@ blockquote { font-size: 0.78em; margin: 0.5em 0; padding: 0.2em 0.8em; }
 pre { font-size: 0.7em; }
 section.compact { font-size: 26px; }
 section.compact img { display: block; margin: 0.3em auto; }
-;" data-marpit-pagination-total="13" data-size="16:9">
-<p><span class="kicker">Recap · Capítulo 1</span></p>
-<h2 id="rag-en-60-segundos-buscar-antes-de-responder">RAG en 60 segundos: buscar antes de responder</h2>
-<p><strong>DOF</strong> (fuentes) → <strong>Markdown</strong> (texto limpio) → <strong>Chunks</strong> (pasajes) → <strong>Retriever</strong> (top-k) → <strong>LLM</strong> (respuesta citada)</p>
-<blockquote>
-<p>RAG = retrieval + generación: el modelo recibe evidencia, no todo el archivo.</p>
-</blockquote>
+;" data-marpit-pagination-total="12" data-size="16:9">
+<p><span class="kicker">Un año después</span></p>
+<h2 id="d%C3%B3nde-estamos">Dónde estamos?</h2>
+<ol>
+<li>Procesamos e indexamos desde 1999</li>
+<li>Creamos herramientas de búsqueda; FTS5 (bug de 21h) - (20 días la creación de vectores)</li>
+<li>Creamos un agente (harness) de búsqueda</li>
+<li>Creamos evaluaciones</li>
+<li>Desarrollamos con agentes</li>
+</ol>
 <footer>DOF–RAG · PyLatam 2026</footer>
 </section>
 </foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="5" data-paginate="true" data-footer="DOF–RAG · PyLatam 2026" data-theme="default" data-style="section {
@@ -386,15 +369,18 @@ blockquote { font-size: 0.78em; margin: 0.5em 0; padding: 0.2em 0.8em; }
 pre { font-size: 0.7em; }
 section.compact { font-size: 26px; }
 section.compact img { display: block; margin: 0.3em auto; }
-;" data-marpit-pagination-total="13" data-size="16:9">
-<p><span class="kicker">Un año después</span></p>
-<h2 id="tres-historias-un-hilo-medir-antes-de-confiar">Tres historias, un hilo: medir antes de confiar</h2>
+;" data-marpit-pagination-total="12" data-size="16:9">
+<p><span class="kicker">Escalón 1 · Corpus</span></p>
+<h2 id="657867-archivos-el-rag-empieza-como-ingenier%C3%ADa-de-datos">657,867 archivos: el RAG empieza como ingeniería de datos</h2>
 <ol>
-<li><strong>Los datos</strong> — un <code>.doc</code> pequeño hace explotar el chunker</li>
-<li><strong>La búsqueda</strong> — híbrido mejora relevancia; FTS5 deja de tardar 21 h</li>
-<li><strong>El agente</strong> — el LLM decide cómo buscar, dentro de un contrato</li>
-<li><strong>El cierre</strong> — agentes de código, Eval v4 pública y lo que sigue</li>
+<li><strong>Descargar <code>.doc</code></strong> — SIDOF, rutas estables y metadatos por documento</li>
+<li><strong>Convertir</strong> — LibreOffice headless: <code>.doc</code> → <code>.docx</code></li>
+<li><strong>Extraer</strong> — Pandoc + Lua: estructura, texto e imágenes</li>
+<li><strong>Verificar</strong> — hashes, tamaños, fallos y reanudación</li>
 </ol>
+<blockquote>
+<p><strong>Lección:</strong> cobertura, fidelidad y reanudación son métricas distintas.</p>
+</blockquote>
 <footer>DOF–RAG · PyLatam 2026</footer>
 </section>
 </foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="6" data-paginate="true" data-footer="DOF–RAG · PyLatam 2026" data-theme="default" data-style="section {
@@ -461,18 +447,35 @@ blockquote { font-size: 0.78em; margin: 0.5em 0; padding: 0.2em 0.8em; }
 pre { font-size: 0.7em; }
 section.compact { font-size: 26px; }
 section.compact img { display: block; margin: 0.3em auto; }
-;" data-marpit-pagination-total="13" data-size="16:9">
-<p><span class="kicker">Escalón 1 · Corpus</span></p>
-<h2 id="657867-archivos-el-rag-empieza-como-ingenier%C3%ADa-de-datos">657,867 archivos: el RAG empieza como ingeniería de datos</h2>
-<ol>
-<li><strong>Descargar <code>.doc</code></strong> — SIDOF, rutas estables y metadatos por documento</li>
-<li><strong>Convertir</strong> — LibreOffice headless: <code>.doc</code> → <code>.docx</code></li>
-<li><strong>Extraer</strong> — Pandoc + Lua: estructura, texto e imágenes</li>
-<li><strong>Verificar</strong> — hashes, tamaños, fallos y reanudación</li>
-</ol>
-<blockquote>
-<p><strong>Lección:</strong> cobertura, fidelidad y reanudación son métricas distintas.</p>
-</blockquote>
+;" data-marpit-pagination-total="12" data-size="16:9">
+<p><span class="kicker">Escalón 2 · Búsqueda</span></p>
+<h2 id="tres-formas-de-buscar-el-mismo-dof">Tres formas de buscar el mismo DOF</h2>
+<table>
+<thead>
+<tr>
+<th>Lexical / BM25</th>
+<th>Vectorial</th>
+<th>Híbrida</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&quot;artículo 27&quot; — exacto</td>
+<td>&quot;apoyos ~= beca&quot; — semántico</td>
+<td>ambas señales — fusiona</td>
+</tr>
+<tr>
+<td>premia palabras, números y siglas</td>
+<td>premia significado y contexto</td>
+<td>combina dos rankings</td>
+</tr>
+<tr>
+<td>rápido · explicable</td>
+<td>tolera paráfrasis</td>
+<td>mejor baseline medido</td>
+</tr>
+</tbody>
+</table>
 <footer>DOF–RAG · PyLatam 2026</footer>
 </section>
 </foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="7" data-paginate="true" data-footer="DOF–RAG · PyLatam 2026" data-theme="default" data-style="section {
@@ -539,35 +542,11 @@ blockquote { font-size: 0.78em; margin: 0.5em 0; padding: 0.2em 0.8em; }
 pre { font-size: 0.7em; }
 section.compact { font-size: 26px; }
 section.compact img { display: block; margin: 0.3em auto; }
-;" data-marpit-pagination-total="13" data-size="16:9">
-<p><span class="kicker">Escalón 2 · Búsqueda</span></p>
-<h2 id="tres-formas-de-buscar-el-mismo-dof">Tres formas de buscar el mismo DOF</h2>
-<table>
-<thead>
-<tr>
-<th>Lexical / BM25</th>
-<th>Vectorial</th>
-<th>Híbrida</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>&quot;artículo 27&quot; — exacto</td>
-<td>&quot;apoyos ~= beca&quot; — semántico</td>
-<td>ambas señales — fusiona</td>
-</tr>
-<tr>
-<td>premia palabras, números y siglas</td>
-<td>premia significado y contexto</td>
-<td>combina dos rankings</td>
-</tr>
-<tr>
-<td>rápido · explicable</td>
-<td>tolera paráfrasis</td>
-<td>mejor baseline medido</td>
-</tr>
-</tbody>
-</table>
+;" data-marpit-pagination-total="12" data-size="16:9">
+<p><span class="kicker">Evidencia · Eval propio</span></p>
+<h2 id="en-nuestro-dominio-h%C3%ADbrido-super%C3%B3-a-cada-componente">En nuestro dominio, híbrido superó a cada componente</h2>
+<p><img src="images/slide09-chart.png" alt="" style="width:560px;" /></p>
+<p>BM25 aporta exactitud; los vectores, paráfrasis. La fusión <em>weighted</em> α=0.5 combinó ambos errores (<strong>+4.5 pts sobre BM25</strong>). No elegimos por moda: medimos preguntas del dominio.</p>
 <footer>DOF–RAG · PyLatam 2026</footer>
 </section>
 </foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="8" data-paginate="true" data-footer="DOF–RAG · PyLatam 2026" data-theme="default" data-style="section {
@@ -634,11 +613,35 @@ blockquote { font-size: 0.78em; margin: 0.5em 0; padding: 0.2em 0.8em; }
 pre { font-size: 0.7em; }
 section.compact { font-size: 26px; }
 section.compact img { display: block; margin: 0.3em auto; }
-;" data-marpit-pagination-total="13" data-size="16:9">
-<p><span class="kicker">Evidencia · Eval propio</span></p>
-<h2 id="en-nuestro-dominio-h%C3%ADbrido-super%C3%B3-a-cada-componente">En nuestro dominio, híbrido superó a cada componente</h2>
-<p><img src="images/slide09-chart.png" alt="" style="width:560px;" /></p>
-<p>BM25 aporta exactitud; los vectores, paráfrasis. La fusión <em>weighted</em> α=0.5 combinó ambos errores (<strong>+4.5 pts sobre BM25</strong>). No elegimos por moda: medimos preguntas del dominio.</p>
+;" data-marpit-pagination-total="12" data-size="16:9">
+<p><span class="kicker">Escalón 3 · Agentes</span></p>
+<h2 id="tres-niveles-para-mejorar-la-b%C3%BAsqueda-ag%C3%A9ntica">Tres niveles para mejorar la <a href="https://softwaredoug.com/blog/2026/06/08/three-kinds-of-agentic-search">búsqueda agéntica</a></h2>
+<table>
+<thead>
+<tr>
+<th>Los tools</th>
+<th>Las riendas (harness)</th>
+<th>El modelo <img class="emoji" draggable="false" alt="🕺" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@17.0.3/assets/svg/1f57a.svg" data-marp-twemoji=""/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>bm25, vector, rerank, graph</td>
+<td>tool loop + plan + contrato</td>
+<td>trazas → política</td>
+</tr>
+<tr>
+<td>retriever y reranker ordenan la evidencia</td>
+<td>pone prompt, ofrece herramientas y cuándo seguir</td>
+<td>aprende a buscar con trayectorias de ejemplo</td>
+</tr>
+<tr>
+<td>el LLM recibe mejores pasajes</td>
+<td>límites y contratos importan</td>
+<td><a href="https://www.mixedbread.com/blog/toast-1">Toast</a>-like · después</td>
+</tr>
+</tbody>
+</table>
 <footer>DOF–RAG · PyLatam 2026</footer>
 </section>
 </foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="9" data-paginate="true" data-footer="DOF–RAG · PyLatam 2026" data-theme="default" data-style="section {
@@ -705,35 +708,16 @@ blockquote { font-size: 0.78em; margin: 0.5em 0; padding: 0.2em 0.8em; }
 pre { font-size: 0.7em; }
 section.compact { font-size: 26px; }
 section.compact img { display: block; margin: 0.3em auto; }
-;" data-marpit-pagination-total="13" data-size="16:9">
-<p><span class="kicker">Escalón 3 · Agentes</span></p>
-<h2 id="tres-niveles-para-mejorar-la-b%C3%BAsqueda-ag%C3%A9ntica">Tres niveles para mejorar la <a href="https://softwaredoug.com/blog/2026/06/08/three-kinds-of-agentic-search">búsqueda agéntica</a></h2>
-<table>
-<thead>
-<tr>
-<th>Los tools</th>
-<th>Las riendas (harness)</th>
-<th>El modelo <img class="emoji" draggable="false" alt="🕺" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@17.0.3/assets/svg/1f57a.svg" data-marp-twemoji=""/></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>bm25, vector, rerank, graph</td>
-<td>tool loop + plan + contrato</td>
-<td>trazas → política</td>
-</tr>
-<tr>
-<td>retriever y reranker ordenan la evidencia</td>
-<td>pone prompt, ofrece herramientas y cuándo seguir</td>
-<td>aprende a buscar con trayectorias de ejemplo</td>
-</tr>
-<tr>
-<td>el LLM recibe mejores pasajes</td>
-<td>límites y contratos importan</td>
-<td><a href="https://www.mixedbread.com/blog/toast-1">Toast</a>-like · después</td>
-</tr>
-</tbody>
-</table>
+;" data-marpit-pagination-total="12" data-size="16:9">
+<p><span class="kicker">Agente acotado</span></p>
+<h2 id="qu%C3%A9-hace-nuestro-harness">Qué hace nuestro harness?</h2>
+<p><strong>Pregunta</strong> (intención + fecha) → <strong>Plan</strong> (qué falta saber) → <strong>Buscar</strong> (lexical · vector · leer) → <strong>Respuesta</strong> (sólo citas leídas) → <strong>Guardar traza</strong></p>
+<pre is="marp-pre" data-auto-scaling="downscale-only"><code>CONTRATO
+turnos &lt;= 8
+calls  &lt;= 8
+if (chunk.is_read ? evidence = true)
+if (turn = last) prepare_answer
+</code></pre>
 <footer>DOF–RAG · PyLatam 2026</footer>
 </section>
 </foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="10" data-paginate="true" data-footer="DOF–RAG · PyLatam 2026" data-theme="default" data-style="section {
@@ -800,16 +784,21 @@ blockquote { font-size: 0.78em; margin: 0.5em 0; padding: 0.2em 0.8em; }
 pre { font-size: 0.7em; }
 section.compact { font-size: 26px; }
 section.compact img { display: block; margin: 0.3em auto; }
-;" data-marpit-pagination-total="13" data-size="16:9">
-<p><span class="kicker">Agente acotado</span></p>
-<h2 id="qu%C3%A9-hace-nuestro-harness">Qué hace nuestro harness?</h2>
-<p><strong>Pregunta</strong> (intención + fecha) → <strong>Plan</strong> (qué falta saber) → <strong>Buscar</strong> (lexical · vector · leer) → <strong>Respuesta</strong> (sólo citas leídas) → <strong>Guardar traza</strong></p>
-<pre is="marp-pre" data-auto-scaling="downscale-only"><code>CONTRATO
-turnos &lt;= 8
-calls  &lt;= 8
-if (chunk.is_read ? evidence = true)
-if (turn = last) prepare_answer
-</code></pre>
+;" data-marpit-pagination-total="12" data-size="16:9">
+<p><span class="kicker">Desarrollo asistido</span></p>
+<h2 id="vibe-coding-agentic-development">Vibe coding? Agentic development?</h2>
+<p>Dejamos hermes y codeclaw</p>
+<ol>
+<li>Cambiamos servidor hetzner por MacBook Pro M3 38GB</li>
+</ol>
+<ul>
+<li>70 USD por servidor -&gt; 39 + 20 USD en agentes</li>
+</ul>
+<ol start="2">
+<li><a href="https://pi.dev">pi.dev</a> + SSH + <a href="https://tailscale.com/">tailscale</a> + tmux/herdr</li>
+<li><a href="https://www.kimi.ai">Kimi.ai</a></li>
+<li><a href="https://openai.com/index/work-with-codex-from-anywhere/">Codex remote control</a></li>
+</ol>
 <footer>DOF–RAG · PyLatam 2026</footer>
 </section>
 </foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="11" data-paginate="true" data-footer="DOF–RAG · PyLatam 2026" data-theme="default" data-style="section {
@@ -876,88 +865,7 @@ blockquote { font-size: 0.78em; margin: 0.5em 0; padding: 0.2em 0.8em; }
 pre { font-size: 0.7em; }
 section.compact { font-size: 26px; }
 section.compact img { display: block; margin: 0.3em auto; }
-;" data-marpit-pagination-total="13" data-size="16:9">
-<p><span class="kicker">Desarrollo asistido</span></p>
-<h2 id="vibe-coding-agentic-development">Vibe coding? Agentic development?</h2>
-<p>Dejamos hermes y codeclaw</p>
-<ol>
-<li>Cambiamos servidor hetzner por MacBook Pro M3 38GB</li>
-</ol>
-<ul>
-<li>70 USD por servidor -&gt; 39 + 20 USD en agentes</li>
-</ul>
-<ol start="2">
-<li><a href="https://pi.dev">pi.dev</a> + SSH + <a href="https://tailscale.com/">tailscale</a> + tmux/herdr</li>
-<li><a href="https://www.kimi.ai">Kimi.ai</a></li>
-<li><a href="https://openai.com/index/work-with-codex-from-anywhere/">Codex remote control</a></li>
-</ol>
-<footer>DOF–RAG · PyLatam 2026</footer>
-</section>
-</foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="12" data-paginate="true" data-footer="DOF–RAG · PyLatam 2026" data-theme="default" data-style="section {
-  font-family: &quot;Helvetica Neue&quot;, Arial, sans-serif;
-  position: relative;
-}
-section::before {
-  content: &quot;&quot;;
-  position: absolute;
-  top: 14px;
-  right: 18px;
-  z-index: 10;
-  width: 86px;
-  height: 86px;
-  padding: 6px;
-  box-sizing: border-box;
-  background: #fff url(&quot;images/repo-qr.svg&quot;) center / contain no-repeat;
-  border-radius: 4px;
-}
-section.title {
-  background-image: url(&quot;images/slide01.png&quot;);
-  background-position: right center;
-  background-repeat: no-repeat;
-  background-size: 400px auto;
-}
-h1 { color: #b3452a; }
-h2 { color: #333; }
-.kicker { color: #b3452a; font-size: 0.7em; text-transform: uppercase; letter-spacing: 0.12em; }
-table { margin: 0 auto; font-size: 0.72em; }
-th, td { padding: 0.25em 0.6em; }
-blockquote { font-size: 0.78em; margin: 0.5em 0; padding: 0.2em 0.8em; }
-pre { font-size: 0.7em; }
-section.compact { font-size: 26px; }
-section.compact img { display: block; margin: 0.3em auto; }
-" lang="C" data-marpit-pagination="12" style="--paginate:true;--footer:DOF–RAG · PyLatam 2026;--theme:default;--style:section {
-  font-family: &quot;Helvetica Neue&quot;, Arial, sans-serif;
-  position: relative;
-}
-section::before {
-  content: &quot;&quot;;
-  position: absolute;
-  top: 14px;
-  right: 18px;
-  z-index: 10;
-  width: 86px;
-  height: 86px;
-  padding: 6px;
-  box-sizing: border-box;
-  background: #fff url(&quot;images/repo-qr.svg&quot;) center / contain no-repeat;
-  border-radius: 4px;
-}
-section.title {
-  background-image: url(&quot;images/slide01.png&quot;);
-  background-position: right center;
-  background-repeat: no-repeat;
-  background-size: 400px auto;
-}
-h1 { color: #b3452a; }
-h2 { color: #333; }
-.kicker { color: #b3452a; font-size: 0.7em; text-transform: uppercase; letter-spacing: 0.12em; }
-table { margin: 0 auto; font-size: 0.72em; }
-th, td { padding: 0.25em 0.6em; }
-blockquote { font-size: 0.78em; margin: 0.5em 0; padding: 0.2em 0.8em; }
-pre { font-size: 0.7em; }
-section.compact { font-size: 26px; }
-section.compact img { display: block; margin: 0.3em auto; }
-;" data-marpit-pagination-total="13" data-size="16:9">
+;" data-marpit-pagination-total="12" data-size="16:9">
 <p><span class="kicker">Producto + Comunidad</span></p>
 <h2 id="c%C3%B3mo-nos-puedes-ayudar">Cómo nos puedes ayudar?</h2>
 <ul>
@@ -972,7 +880,7 @@ section.compact img { display: block; margin: 0.3em auto; }
 </ul>
 <footer>DOF–RAG · PyLatam 2026</footer>
 </section>
-</foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="13" data-paginate="true" data-class="compact" data-theme="default" data-style="section {
+</foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="12" data-paginate="true" data-class="compact" data-theme="default" data-style="section {
   font-family: &quot;Helvetica Neue&quot;, Arial, sans-serif;
   position: relative;
 }
@@ -1004,7 +912,7 @@ blockquote { font-size: 0.78em; margin: 0.5em 0; padding: 0.2em 0.8em; }
 pre { font-size: 0.7em; }
 section.compact { font-size: 26px; }
 section.compact img { display: block; margin: 0.3em auto; }
-" lang="C" class="compact" data-marpit-pagination="13" style="--paginate:true;--class:compact;--theme:default;--style:section {
+" lang="C" class="compact" data-marpit-pagination="12" style="--paginate:true;--class:compact;--theme:default;--style:section {
   font-family: &quot;Helvetica Neue&quot;, Arial, sans-serif;
   position: relative;
 }
@@ -1036,7 +944,7 @@ blockquote { font-size: 0.78em; margin: 0.5em 0; padding: 0.2em 0.8em; }
 pre { font-size: 0.7em; }
 section.compact { font-size: 26px; }
 section.compact img { display: block; margin: 0.3em auto; }
-;" data-marpit-pagination-total="13" data-size="16:9">
+;" data-marpit-pagination-total="12" data-size="16:9">
 <p><span class="kicker">Qué sigue</span></p>
 <h2 id="historia-nuevas-fuentes-y-mejor-b%C3%BAsqueda">Historia, nuevas fuentes y mejor búsqueda</h2>
 <ol>
@@ -1059,7 +967,14 @@ Abrir con continuidad: el capítulo 1 fue construir un RAG; este capítulo es de
 [Sources]
 - Repositorio DOF-RAG — https://github.com/CodeandoGuadalajara/dof-rag
 - Sitio y bitácora del proyecto — https://codeandoguadalajara.github.io/dof-rag-website/es/
-[/Sources]</p></div><div class="bespoke-marp-note" data-index="1" tabindex="0"><p>Tiempo sugerido: 1:30
+[/Sources]</p></div><div class="bespoke-marp-note" data-index="1" tabindex="0"><p>Tiempo sugerido: 1:50
+
+Definir RAG con una analogía sencilla. En vez de pedir al modelo que recuerde todo el DOF, primero buscamos pasajes y luego se los entregamos para responder. Chunk es un fragmento manejable; retriever es el componente que ordena fragmentos. El capítulo 1 era lineal: el mismo camino para cada archivo y la misma estrategia para cada pregunta.
+
+[Sources]
+- Paper original de RAG — https://arxiv.org/abs/2005.11401
+- Repositorio DOF-RAG — https://github.com/CodeandoGuadalajara/dof-rag
+[/Sources]</p></div><div class="bespoke-marp-note" data-index="2" tabindex="0"><p>Tiempo sugerido: 1:30
 
 Explicar el DOF sin asumir contexto jurídico: es el registro oficial donde México publica leyes, decretos, reglamentos, acuerdos y normas. La información es pública, pero una pregunta cotidiana puede exigir conectar publicaciones de distintos años y dependencias. La meta no es una respuesta convincente: es una respuesta que permita abrir la fuente y verificarla.
 
@@ -1067,30 +982,14 @@ Explicar el DOF sin asumir contexto jurídico: es el registro oficial donde Méx
 - Sitio DOF-RAG — https://codeandoguadalajara.github.io/dof-rag-website/es/
 - Conversión de 657 mil documentos Word — https://codeandoguadalajara.github.io/dof-rag-website/es/blog/2026/04/657-mil-documentos-despues-cmo-convertimos-todo-el-dof-a-markdown/
 - Pipeline histórico del proyecto — https://codeandoguadalajara.github.io/dof-rag-website/es/blog/2025/11/cuatro-pasos-para-domar-el-dof-conversin-limpieza-anlisis-y-estructura/
-[/Sources]</p></div><div class="bespoke-marp-note" data-index="2" tabindex="0"><p>Tiempo sugerido: 1:00
-
-Usar las cifras para cambiar la escala mental. Ya no son algunos PDFs: la era Word completa produjo cientos de miles de documentos y millones de chunks. Las 42 preguntas no pretenden cubrir el derecho mexicano; son el inicio de una evaluación de dominio pública, trazable y revisable.
-
-[Sources]
-- PR #62: construcción del corpus completo — https://github.com/CodeandoGuadalajara/dof-rag/pull/62
-- Blog: bugs de escala del corpus — https://codeandoguadalajara.github.io/dof-rag-website/es/blog/2026/08/corpus-completo-bugs-de-escala/
-- PR #65: publicación de Eval v4 — https://github.com/CodeandoGuadalajara/dof-rag/pull/65
-- Eval v4 — https://codeandoguadalajara.github.io/dof-rag-website/es/evals/v4/
-[/Sources]</p></div><div class="bespoke-marp-note" data-index="3" tabindex="0"><p>Tiempo sugerido: 1:50
-
-Definir RAG con una analogía sencilla. En vez de pedir al modelo que recuerde todo el DOF, primero buscamos pasajes y luego se los entregamos para responder. Chunk es un fragmento manejable; retriever es el componente que ordena fragmentos. El capítulo 1 era lineal: el mismo camino para cada archivo y la misma estrategia para cada pregunta.
-
-[Sources]
-- Paper original de RAG — https://arxiv.org/abs/2005.11401
-- Repositorio DOF-RAG — https://github.com/CodeandoGuadalajara/dof-rag
-[/Sources]</p></div><div class="bespoke-marp-note" data-index="4" tabindex="0"><p>Tiempo sugerido: 0:50
+[/Sources]</p></div><div class="bespoke-marp-note" data-index="3" tabindex="0"><p>Tiempo sugerido: 0:50
 
 Presentar el mapa como tres historias y un cierre. En cada historia seguiremos el mismo patrón: qué parecía razonable, qué falló al escalar y qué regla de diseño quedó. Así el público puede separar las piezas sin perder el hilo.
 
 [Sources]
 - Repositorio DOF-RAG — https://github.com/CodeandoGuadalajara/dof-rag
 - Bitácora del proyecto — https://codeandoguadalajara.github.io/dof-rag-website/es/
-[/Sources]</p></div><div class="bespoke-marp-note" data-index="5" tabindex="0"><p>Tiempo sugerido: 2:10
+[/Sources]</p></div><div class="bespoke-marp-note" data-index="4" tabindex="0"><p>Tiempo sugerido: 2:10
 
 Recorrer el pipeline como Python de producción. Cada etapa deja artefactos, registra fallos y permite reanudar. LibreOffice convierte el formato binario; Pandoc y un filtro Lua preservan estructura e imágenes; hashes y tamaños permiten verificar cobertura. Antes de discutir agentes, hay que construir un corpus observable y repetible.
 
@@ -1098,7 +997,7 @@ Recorrer el pipeline como Python de producción. Cada etapa deja artefactos, reg
 - Blog: conversión de la era Word — https://codeandoguadalajara.github.io/dof-rag-website/es/blog/2026/04/657-mil-documentos-despues-cmo-convertimos-todo-el-dof-a-markdown/
 - Blog: cuatro pasos del pipeline — https://codeandoguadalajara.github.io/dof-rag-website/es/blog/2025/11/cuatro-pasos-para-domar-el-dof-conversin-limpieza-anlisis-y-estructura/
 - PR #53: enriquecimiento con captions de imágenes — https://github.com/CodeandoGuadalajara/dof-rag/pull/53
-[/Sources]</p></div><div class="bespoke-marp-note" data-index="6" tabindex="0"><p>Tiempo sugerido: 2:15
+[/Sources]</p></div><div class="bespoke-marp-note" data-index="5" tabindex="0"><p>Tiempo sugerido: 2:15
 
 Explicar BM25 como un contador sofisticado que premia coincidencias raras: títulos, números de artículo y siglas. Explicar embeddings como coordenadas: textos con significado parecido quedan cerca aunque no compartan palabras. La búsqueda híbrida fusiona ambos rankings. No presentar una como sustituto universal de la otra; el tipo de consulta cambia qué señal ayuda.
 
@@ -1107,7 +1006,7 @@ Explicar BM25 como un contador sofisticado que premia coincidencias raras: títu
 - Paper: Late Chunking — https://arxiv.org/abs/2409.04701
 - Paper original de Reciprocal Rank Fusion — https://research.google/pubs/reciprocal-rank-fusion-outperforms-condorcet-and-individual-rank-learning-methods/
 - PR #58: BM25, late chunking y benchmark — https://github.com/CodeandoGuadalajara/dof-rag/pull/58
-[/Sources]</p></div><div class="bespoke-marp-note" data-index="7" tabindex="0"><p>Tiempo sugerido: 1:50
+[/Sources]</p></div><div class="bespoke-marp-note" data-index="6" tabindex="0"><p>Tiempo sugerido: 1:50
 
 Leer cuatro barras: Vector 56.1, BM25 61.6, RRF 63.3 e híbrido weighted 66.1 en MRR × 100. MRR recompensa que el documento correcto aparezca arriba. El híbrido ganó 4.5 puntos sobre BM25 sin cambiar de modelo: combinó errores distintos. Aclarar que es un resultado de nuestro conjunto de preguntas, no una ley universal.
 
@@ -1116,7 +1015,7 @@ Leer cuatro barras: Vector 56.1, BM25 61.6, RRF 63.3 e híbrido weighted 66.1 en
 - PR #59: recuperación híbrida — https://github.com/CodeandoGuadalajara/dof-rag/pull/59
 - Commit: evaluación de 499 documentos / 3,023 consultas — https://github.com/CodeandoGuadalajara/dof-rag/commit/2c9a890ea914b9c462f604a33407f61aefbe2192
 - Paper original de Reciprocal Rank Fusion — https://research.google/pubs/reciprocal-rank-fusion-outperforms-condorcet-and-individual-rank-learning-methods/
-[/Sources]</p></div><div class="bespoke-marp-note" data-index="8" tabindex="0"><p>Tiempo sugerido: 2:20
+[/Sources]</p></div><div class="bespoke-marp-note" data-index="7" tabindex="0"><p>Tiempo sugerido: 2:20
 
 Usar la taxonomía de Doug Turnbull para desambiguar ‘búsqueda agéntica’. Retrieval-first mejora lo que el buscador entrega. Harness-first permite que un loop elija consultas y herramientas. Model-first entrena un modelo con trayectorias de búsqueda. Ubicar el proyecto: hoy combinamos búsqueda híbrida con un harness acotado; un modelo especializado queda después.
 
@@ -1125,7 +1024,7 @@ Usar la taxonomía de Doug Turnbull para desambiguar ‘búsqueda agéntica’. 
 - Paper ReAct — https://arxiv.org/abs/2210.03629
 - Toast-1: search model trained from trajectories — https://www.mixedbread.com/blog/toast-1
 - PR #67: bounded agent loop — https://github.com/CodeandoGuadalajara/dof-rag/pull/67
-[/Sources]</p></div><div class="bespoke-marp-note" data-index="9" tabindex="0"><p>Tiempo sugerido: 2:30
+[/Sources]</p></div><div class="bespoke-marp-note" data-index="8" tabindex="0"><p>Tiempo sugerido: 2:30
 
 Recorrer el diagrama. El LLM puede planear, escoger búsqueda lexical, vectorial o híbrida, listar publicaciones y leer pasajes. La frontera clave está entre descubrir y citar: un resultado de búsqueda no es evidencia; sólo lo leído puede sostener la respuesta. El contrato limita turnos y herramientas, fija fecha de corte y guarda la traza. Agéntico no significa sin límites.
 
@@ -1134,7 +1033,7 @@ Recorrer el diagrama. El LLM puede planear, escoger búsqueda lexical, vectorial
 - Commit: exigir respuestas citadas — https://github.com/CodeandoGuadalajara/dof-rag/commit/5b612e7e902609d48db1e642dbfe27bdafcd5b7a
 - Commit: cobertura multi-documento — https://github.com/CodeandoGuadalajara/dof-rag/commit/103f57286cb16eb605a4889a26a2043852cd4220
 - Paper ReAct — https://arxiv.org/abs/2210.03629
-[/Sources]</p></div><div class="bespoke-marp-note" data-index="10" tabindex="0"><p>Tiempo sugerido: 1:40
+[/Sources]</p></div><div class="bespoke-marp-note" data-index="9" tabindex="0"><p>Tiempo sugerido: 1:40
 
 Aterrizar el uso real: ChatGPT/Codex con control remoto y pi agent por SSH ayudaron a encontrar huecos de fechas, generar scripts de auditoría, revisar PRs y ejecutar tareas largas. El patrón fue detectar un gap, acotar un entregable revisable, exigir tests o reportes reproducibles y mantener la decisión de merge en una persona. El agente amplía throughput; no recibe autoridad sobre la calidad.
 
@@ -1143,7 +1042,7 @@ Aterrizar el uso real: ChatGPT/Codex con control remoto y pi agent por SSH ayuda
 - PR #62: auditoría y bugs de escala — https://github.com/CodeandoGuadalajara/dof-rag/pull/62
 - PR #63: benchmark reproducible — https://github.com/CodeandoGuadalajara/dof-rag/pull/63
 - PR #67: agente acotado y revisión — https://github.com/CodeandoGuadalajara/dof-rag/pull/67
-[/Sources]</p></div><div class="bespoke-marp-note" data-index="11" tabindex="0"><p>Tiempo sugerido: 1:45
+[/Sources]</p></div><div class="bespoke-marp-note" data-index="10" tabindex="0"><p>Tiempo sugerido: 1:45
 
 Hacer el llamado concreto. Abrir Eval v4, elegir una pregunta que la persona entienda y comprobar cuatro cosas: claridad, fecha de corte, respuesta de referencia y evidencia. No pedir revisar las 42. Una corrección pequeña mejora el benchmark con el que compararemos buscadores, rerankers y agentes posteriores. Dejar unos segundos para fotografiar la URL.
 
@@ -1151,7 +1050,7 @@ Hacer el llamado concreto. Abrir Eval v4, elegir una pregunta que la persona ent
 - Eval v4: página de revisión — https://codeandoguadalajara.github.io/dof-rag-website/es/evals/v4/
 - Blog: evidencia y retrieval de Eval v4 — https://codeandoguadalajara.github.io/dof-rag-website/es/blog/2026/08/eval-v4-evidencia-retrieval/
 - PR #65: publicar Eval v4 — https://github.com/CodeandoGuadalajara/dof-rag/pull/65
-[/Sources]</p></div><div class="bespoke-marp-note" data-index="12" tabindex="0"><p>Tiempo sugerido: 1:15 + preguntas
+[/Sources]</p></div><div class="bespoke-marp-note" data-index="11" tabindex="0"><p>Tiempo sugerido: 1:15 + preguntas
 
 Cerrar con continuidad. OCR pre-1999 abre la era escaneada; más fuentes amplían el mapa legal; reranking mejora la evidencia dentro del documento. La apuesta de investigación es usar trazas y juicios del eval para entrenar un modelo de búsqueda especializado, al estilo Toast-1. Repetir una sola acción inmediata: revisar una pregunta de Eval v4. Dejar la slide visible durante preguntas.
 

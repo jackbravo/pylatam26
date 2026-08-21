@@ -68,59 +68,6 @@ Abrir con continuidad: el capítulo 1 fue construir un RAG; este capítulo es de
 -->
 ---
 
-<span class="kicker">El DOF</span>
-
-## El DOF publica la ley. Encontrarla sigue siendo difícil
-
-- **Registro oficial** — leyes, decretos, reglamentos, acuerdos y normas desde 1930
-- **El problema** — información pública, pero repartida entre años, formatos y dependencias
-- **Pregunta ciudadana** — *"¿Qué permisos necesito para abrir un restaurante en Guadalajara?"*
-
-**La respuesta existe. Está repartida.**
-
-Nuestra misión: preguntas naturales, respuestas con citas verificables.
-
-`dof-rag = buscar · leer · citar`
-
-<!--
-Tiempo sugerido: 1:30
-
-Explicar el DOF sin asumir contexto jurídico: es el registro oficial donde México publica leyes, decretos, reglamentos, acuerdos y normas. La información es pública, pero una pregunta cotidiana puede exigir conectar publicaciones de distintos años y dependencias. La meta no es una respuesta convincente: es una respuesta que permita abrir la fuente y verificarla.
-
-[Sources]
-- Sitio DOF-RAG — https://codeandoguadalajara.github.io/dof-rag-website/es/
-- Conversión de 657 mil documentos Word — https://codeandoguadalajara.github.io/dof-rag-website/es/blog/2026/04/657-mil-documentos-despues-cmo-convertimos-todo-el-dof-a-markdown/
-- Pipeline histórico del proyecto — https://codeandoguadalajara.github.io/dof-rag-website/es/blog/2025/11/cuatro-pasos-para-domar-el-dof-conversin-limpieza-anlisis-y-estructura/
-[/Sources]
--->
----
-
-<span class="kicker">La escala</span>
-
-## El prototipo dejó de caber
-
-La pregunta cambió de *"¿funciona?"* a *"¿podemos verificarlo a escala?"*
-
-| | |
-|---|---|
-| **657,867** | documentos Word convertidos e incorporados al corpus |
-| **6.73 M** | chunks reconstruibles e indexables |
-| **42** | preguntas curadas en Eval v4, con evidencia de referencia |
-
-<!--
-Tiempo sugerido: 1:00
-
-Usar las cifras para cambiar la escala mental. Ya no son algunos PDFs: la era Word completa produjo cientos de miles de documentos y millones de chunks. Las 42 preguntas no pretenden cubrir el derecho mexicano; son el inicio de una evaluación de dominio pública, trazable y revisable.
-
-[Sources]
-- PR #62: construcción del corpus completo — https://github.com/CodeandoGuadalajara/dof-rag/pull/62
-- Blog: bugs de escala del corpus — https://codeandoguadalajara.github.io/dof-rag-website/es/blog/2026/08/corpus-completo-bugs-de-escala/
-- PR #65: publicación de Eval v4 — https://github.com/CodeandoGuadalajara/dof-rag/pull/65
-- Eval v4 — https://codeandoguadalajara.github.io/dof-rag-website/es/evals/v4/
-[/Sources]
--->
----
-
 <span class="kicker">Recap · Capítulo 1</span>
 
 ## RAG en 60 segundos: buscar antes de responder
@@ -141,14 +88,40 @@ Definir RAG con una analogía sencilla. En vez de pedir al modelo que recuerde t
 -->
 ---
 
+<span class="kicker">El DOF</span>
+
+## El DOF publica la ley. Encontrarla sigue siendo difícil
+
+- **Registro oficial** — leyes, decretos, reglamentos, acuerdos y normas desde 1930
+- **El problema** — información pública, pero repartida entre años, formatos y dependencias
+- **Pregunta ciudadana** — *"¿Qué permisos necesito para abrir un restaurante en Guadalajara?"*
+
+**La respuesta existe. Está repartida.**
+
+Nuestra misión: preguntas naturales, respuestas con citas verificables.
+
+<!--
+Tiempo sugerido: 1:30
+
+Explicar el DOF sin asumir contexto jurídico: es el registro oficial donde México publica leyes, decretos, reglamentos, acuerdos y normas. La información es pública, pero una pregunta cotidiana puede exigir conectar publicaciones de distintos años y dependencias. La meta no es una respuesta convincente: es una respuesta que permita abrir la fuente y verificarla.
+
+[Sources]
+- Sitio DOF-RAG — https://codeandoguadalajara.github.io/dof-rag-website/es/
+- Conversión de 657 mil documentos Word — https://codeandoguadalajara.github.io/dof-rag-website/es/blog/2026/04/657-mil-documentos-despues-cmo-convertimos-todo-el-dof-a-markdown/
+- Pipeline histórico del proyecto — https://codeandoguadalajara.github.io/dof-rag-website/es/blog/2025/11/cuatro-pasos-para-domar-el-dof-conversin-limpieza-anlisis-y-estructura/
+[/Sources]
+-->
+---
+
 <span class="kicker">Un año después</span>
 
-## Tres historias, un hilo: medir antes de confiar
+## Dónde estamos?
 
-1. **Los datos** — un `.doc` pequeño hace explotar el chunker
-2. **La búsqueda** — híbrido mejora relevancia; FTS5 deja de tardar 21 h
-3. **El agente** — el LLM decide cómo buscar, dentro de un contrato
-4. **El cierre** — agentes de código, Eval v4 pública y lo que sigue
+1. Procesamos e indexamos desde 1999
+2. Creamos herramientas de búsqueda; FTS5 (bug de 21h) - (20 días la creación de vectores)
+3. Creamos un agente (harness) de búsqueda
+4. Creamos evaluaciones
+5. Desarrollamos con agentes
 
 <!--
 Tiempo sugerido: 0:50
