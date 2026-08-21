@@ -1,8 +1,9 @@
 # De RAG simple a agentes · PyLatam 2026
 
 Presentación en formato [Marp](https://marp.app/) (Markdown) convertida desde
-`DOF-RAG-PyLatam-2026.pptx`. Incluye las 16 láminas, el logo original y las
-notas del presentador (tiempos sugeridos, guion y fuentes).
+[DOF-RAG-PyLatam-2026.pptx](DOF-RAG-PyLatam-2026.pptx). Incluye las 16 láminas,
+el logo original y las notas del presentador (tiempos sugeridos, guion y
+fuentes).
 
 ## Archivos
 
@@ -12,6 +13,7 @@ notas del presentador (tiempos sugeridos, guion y fuentes).
 | `images/` | Recursos (logo de la portada) |
 | `index.html` | Exportación HTML estática (lista para publicar) |
 | `slides.pdf` | Exportación PDF |
+| [`DOF-RAG-PyLatam-2026.pptx`](DOF-RAG-PyLatam-2026.pptx) | Archivo PowerPoint original |
 
 ## Requisitos
 
