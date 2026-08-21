@@ -58,9 +58,10 @@ Abre `index.html` en el navegador:
 
 ## Publicar en GitHub Pages
 
-1. Sube esta carpeta a un repositorio (o a la rama `gh-pages`).
-2. En *Settings → Pages*, elige la rama y carpeta correspondiente.
-3. El archivo debe llamarse `index.html` (ya lo está).
+El repositorio incluye un workflow en `.github/workflows/pages.yml` que
+publica automáticamente `index.html` y los recursos estáticos cada vez que se
+actualiza `main`. En el repositorio de GitHub, selecciona *Settings → Pages*
+y elige **GitHub Actions** como fuente la primera vez.
 
 ## Estructura de `slides.md`
 
