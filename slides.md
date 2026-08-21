@@ -9,6 +9,32 @@ footer: DOF–RAG · PyLatam 2026
 style: |
   section {
     font-family: "Helvetica Neue", Arial, sans-serif;
+    position: relative;
+  }
+  section::after {
+    content: "";
+    position: absolute;
+    top: 18px;
+    right: 24px;
+    z-index: 10;
+    width: 72px;
+    height: 72px;
+    padding: 5px;
+    box-sizing: border-box;
+    background: #fff url("images/repo-qr.svg") center / contain no-repeat;
+    border-radius: 4px;
+  }
+  .repo-qr-title {
+    position: absolute;
+    top: 18px;
+    right: 24px;
+    z-index: 10;
+    width: 72px;
+    height: 72px;
+    padding: 5px;
+    box-sizing: border-box;
+    background: #fff;
+    border-radius: 4px;
   }
   h1 { color: #b3452a; }
   h2 { color: #333; }
@@ -34,6 +60,8 @@ Lecciones construyendo sistemas de IA open source · capítulo 2
 Codeando Guadalajara · DOF–RAG
 
 ![bg right:30% w:400](images/slide01.png)
+
+<img class="repo-qr-title" src="images/repo-qr.svg" alt="Repositorio DOF-RAG" />
 
 Archivo computacional abierto — México · 1999–2026
 
@@ -167,44 +195,15 @@ Recorrer el pipeline como Python de producción. Cada etapa deja artefactos, reg
 -->
 ---
 
-<!-- _footer: Profundiza: blog 'Bugs de escala' · PR #62 en notas -->
-
-<span class="kicker">Bug de escala · Chunking</span>
-
-## Un archivo de 6.2 MB produjo 21 GiB de chunks
-
-**entrada 6.2 MB** → **21 GiB salida accidental**
-
-- **519,113 chunks**
-- **66 KB** — encabezado ASCII de una tabla gigante
-- **≤ 0** — presupuesto de tokens; aparecieron chunks de 1 carácter
-- **195** — chunks después del fix, generados en 4 segundos
-
-<!--
-Tiempo sugerido: 2:20
-
-Contar la secuencia causal. Un documento de 6.2 MB tenía un encabezado de tabla ASCII de 66 KB. El chunker restó ese encabezado al límite de tokens; el presupuesto quedó en cero o negativo y un fallback produjo 519,113 chunks de un carácter. El resultado ocupó 21 GiB. El fix agregó invariantes y manejo específico de tablas gigantes: 195 chunks en cuatro segundos. Lección: valida propiedades del resultado, no sólo que la función termine.
-
-[Sources]
-- Blog: corpus completo y bugs de escala — https://codeandoguadalajara.github.io/dof-rag-website/es/blog/2026/08/corpus-completo-bugs-de-escala/
-- PR #62: corpus completo, incidentes y correcciones — https://github.com/CodeandoGuadalajara/dof-rag/pull/62
-- Blog: patrón de chunking del DOF — https://codeandoguadalajara.github.io/dof-rag-website/es/blog/2026/05/chunker-patron-dof/
-- Blog: Custom vs Chonkie — https://codeandoguadalajara.github.io/dof-rag-website/es/blog/2026/07/custom-vs-chonkie-decision-chunker/
-[/Sources]
--->
----
-
 <span class="kicker">Escalón 2 · Búsqueda</span>
 
 ## Tres formas de buscar el mismo DOF
 
 | Lexical / BM25 | Vectorial | Híbrida |
 |---|---|---|
-| "artículo 27" — exacto | "regla sobre agua" — semántico | ambas señales — fusiona |
+| "artículo 27" — exacto | "apoyos ~= beca" — semántico | ambas señales — fusiona |
 | premia palabras, números y siglas | premia significado y contexto | combina dos rankings |
 | rápido · explicable | tolera paráfrasis | mejor baseline medido |
-
-> Python mental model: dos funciones de score, una fusión y una eval para elegir.
 
 <!--
 Tiempo sugerido: 2:15
@@ -219,9 +218,6 @@ Explicar BM25 como un contador sofisticado que premia coincidencias raras: títu
 [/Sources]
 -->
 ---
-
-<!-- _footer: Benchmark híbrido · PR #59 y corrida reproducible en notas -->
-<!-- _class: compact -->
 
 <span class="kicker">Evidencia · Eval propio</span>
 
@@ -245,46 +241,15 @@ Leer cuatro barras: Vector 56.1, BM25 61.6, RRF 63.3 e híbrido weighted 66.1 en
 -->
 ---
 
-<!-- _footer: Profundiza: evaluación BM25 · PR #63 en notas -->
-
-<span class="kicker">Bug de escala · FTS5</span>
-
-## El mismo benchmark: 21 horas → 34 minutos
-
-**21 h** consulta con stopwords → **34 min** poda por IDF → **0.7 s** por consulta
-
-top-50 igual: **99.97%**
-
-- **"de"** aparecía en casi todos los documentos
-- **df > N/2** — eliminar términos que no discriminan
-- **top-50** — candidatos idénticos después de la poda
-
-> La optimización fue semántica: pedirle menos al índice sin cambiar el resultado.
-
-<!--
-Tiempo sugerido: 2:20
-
-Una corrida del benchmark tardaba unas 21 horas. En FTS5, palabras como ‘de’ aparecían en 99.97% de los documentos; atravesaban posting lists enormes sin ayudar a ordenar. Podamos términos con frecuencia documental mayor a N/2. La corrida bajó a 34 minutos y cada consulta a unos 0.7 segundos. La verificación fue comparar top-50 antes y después: idénticos. Optimizar fue entender la consulta, no cambiar de base de datos.
-
-[Sources]
-- Blog: evaluación BM25 en el corpus completo — https://codeandoguadalajara.github.io/dof-rag-website/es/blog/2026/08/eval-bm25-corpus-completo/
-- PR #63: BM25 v3 y evaluación full-corpus — https://github.com/CodeandoGuadalajara/dof-rag/pull/63
-- Documentación oficial de SQLite FTS5 — https://www.sqlite.org/fts5.html
-[/Sources]
--->
----
-
 <span class="kicker">Escalón 3 · Agentes</span>
 
-## Tres caminos hacia la búsqueda agéntica
+## Tres niveles para mejorar la [búsqueda agéntica](https://softwaredoug.com/blog/2026/06/08/three-kinds-of-agentic-search)
 
-| Retrieval primero (buscador) | Agente al mando (harness) | Modelo entrenado (modelo) |
+| Los tools | Las riendas (harness) | El modelo 🕺 |
 |---|---|---|
-| mejor contexto | plan + herramientas | trazas → política |
-| retriever y reranker ordenan la evidencia | decide consultas, herramientas y cuándo seguir | aprende a buscar con trayectorias de ejemplo |
-| el LLM recibe mejores pasajes | límites y trazas importan | Toast-like · después |
-
-> DOF-RAG hoy: retrieval híbrido + harness acotado; modelo especializado, después.
+| bm25, vector, rerank, graph | tool loop + plan + contrato | trazas → política |
+| retriever y reranker ordenan la evidencia | pone prompt, ofrece herramientas y cuándo seguir | aprende a buscar con trayectorias de ejemplo |
+| el LLM recibe mejores pasajes | límites y contratos importan | [Toast](https://www.mixedbread.com/blog/toast-1)-like · después |
 
 <!--
 Tiempo sugerido: 2:20
@@ -300,11 +265,9 @@ Usar la taxonomía de Doug Turnbull para desambiguar ‘búsqueda agéntica’. 
 -->
 ---
 
-<!-- _footer: Implementación abierta: PR #67 y commits de evidencia en notas -->
-
 <span class="kicker">Agente acotado</span>
 
-## Nuestro agente explora; el contrato decide si puede responder
+## Qué hace nuestro harness?
 
 **Pregunta** (intención + fecha) → **Plan** (qué falta saber) → **Buscar** (lexical · vector · leer) → **Respuesta** (sólo citas leídas)
 
@@ -316,8 +279,6 @@ cutoff = fijo
 citar  = leído
 trace  = sí
 ```
-
-> Agéntico no significa autónomo: significa decisiones explícitas y observables.
 
 <!--
 Tiempo sugerido: 2:30
@@ -359,16 +320,17 @@ Usar el ejemplo como protocolo, no como afirmación jurídica específica. Una p
 
 <span class="kicker">Desarrollo asistido</span>
 
-## Los agentes de código ampliaron el equipo, no la autoridad
+## Vibe coding? Agentic development?
 
-ChatGPT / Codex con control remoto · **pi agent por SSH**
+Codex con control remoto + pi.dev con Kimi por SSH
 
-1. **Detectar gap** — fechas faltantes, métricas dudosas, riesgos de escala
-2. **Acotar tarea** — un script, un benchmark o un PR revisable
-3. **Exigir prueba** — diff, tests, reportes y comandos reproducibles
-4. **Revisión humana** — interpretar resultados y decidir qué se integra
+1. Cambiamos servidor hetzner por MacBook Pro M3 38GB
+  - 70 USD por servidor -> 39 + 20 USD en agentes
+2. El humano dirige el desarrollo
+3. Kimi y ChatGPT se revisan mutuamente
+4. Hay evaluaciones a cada paso
 
-> **Regla del equipo:** el agente acelera la producción de evidencia; las personas conservan el criterio y el merge.
+> El agente acelera la producción de evidencia; las personas conservan el criterio y el merge.
 
 <!--
 Tiempo sugerido: 1:40
@@ -384,20 +346,16 @@ Aterrizar el uso real: ChatGPT/Codex con control remoto y pi agent por SSH ayuda
 -->
 ---
 
-<!-- _footer: Eval v4 · enlace completo, reporte y PRs en notas -->
-
 <span class="kicker">Producto + Comunidad</span>
 
 ## Eval v4: ayúdanos a mejorar las preguntas
 
-- **UI + registro** — cualquiera puede probar consultas reales
-- **Código + bitácora** — PRs, decisiones, métricas y bugs reproducibles
-- **Eval v4 abierta** — 42 preguntas · fecha de corte · respuesta · evidencia
-
-**No hace falta revisar las 42.**
-Elige una y valida: claridad · vigencia · respuesta · evidencia.
-
-`dof-rag-website/es/evals/v4`
+- Preguntas generadas por un agente en el [eval4](https://codeandoguadalajara.github.io/dof-rag-website/es/evals/v4)
+- Usadas para medir el avance del agente
+- Categorías como:
+  - Listas completas: espera que la respuesta contenga todos los valores esperados
+  - Vigencia y transitorios: observa que las fechas sean validas
+  - Premisas falsas: para ver que no inventemos respuestas
 
 <!--
 Tiempo sugerido: 1:45
