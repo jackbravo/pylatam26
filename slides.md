@@ -52,7 +52,7 @@ style: |
 Lecciones construyendo sistemas de IA open source · capítulo 2
 
 **Joaquín Bravo Contreras**
-Codeando Guadalajara · DOF–RAG
+[DOF–RAG](https://github.com/CodeandoGuadalajara/dof-rag) - [Blog](https://codeandoguadalajara.github.io/dof-rag-website/es/)
 
 Archivo computacional abierto — México · 1999–2026
 
@@ -260,15 +260,14 @@ Usar la taxonomía de Doug Turnbull para desambiguar ‘búsqueda agéntica’. 
 
 ## Qué hace nuestro harness?
 
-**Pregunta** (intención + fecha) → **Plan** (qué falta saber) → **Buscar** (lexical · vector · leer) → **Respuesta** (sólo citas leídas)
+**Pregunta** (intención + fecha) → **Plan** (qué falta saber) → **Buscar** (lexical · vector · leer) → **Respuesta** (sólo citas leídas) → **Guardar traza**
 
 ```
 CONTRATO
 turnos <= 8
 calls  <= 8
-cutoff = fijo
-citar  = leído
-trace  = sí
+if (chunk.is_read ? evidence = true)
+if (turn = last) prepare_answer
 ```
 
 <!--
@@ -285,43 +284,17 @@ Recorrer el diagrama. El LLM puede planear, escoger búsqueda lexical, vectorial
 -->
 ---
 
-<span class="kicker">Agente acotado · Ejemplo</span>
-
-## Un buen agente también sabe cuándo no responder
-
-- **Pregunta** — *"¿Cuándo se derogó esta norma?"*
-- **Explora** — busca por título y fecha; luego lee los pasajes
-- **Decide** — cita una fecha o declara evidencia insuficiente
-
-> La búsqueda pone a prueba la premisa antes de producir una respuesta.
-
-<!--
-Tiempo sugerido: 1:35
-
-Usar el ejemplo como protocolo, no como afirmación jurídica específica. Una pregunta puede contener una premisa falsa o no demostrada. El agente primero descubre publicaciones, luego lee evidencia y sólo entonces decide: devolver una fecha con cita o declarar evidencia insuficiente. Un sistema que se abstiene correctamente puede ser más útil que uno que siempre completa.
-
-[Sources]
-- PR #67: corrección de premisas y abstención — https://github.com/CodeandoGuadalajara/dof-rag/pull/67
-- Commit: correcciones sustantivas de premisa — https://github.com/CodeandoGuadalajara/dof-rag/commit/eefdb1c3e618308bbd5656723239c3efbfe68b7b
-- SURE-RAG: evidence sufficiency — https://arxiv.org/abs/2605.03534
-- Survey de evaluación de RAG — https://arxiv.org/abs/2504.14891
-[/Sources]
--->
----
-
 <span class="kicker">Desarrollo asistido</span>
 
 ## Vibe coding? Agentic development?
 
-Codex con control remoto + pi.dev con Kimi por SSH
+Dejamos hermes y codeclaw
 
 1. Cambiamos servidor hetzner por MacBook Pro M3 38GB
   - 70 USD por servidor -> 39 + 20 USD en agentes
-2. El humano dirige el desarrollo
-3. Kimi y ChatGPT se revisan mutuamente
-4. Hay evaluaciones a cada paso
-
-> El agente acelera la producción de evidencia; las personas conservan el criterio y el merge.
+2. [pi.dev](https://pi.dev) + SSH + [tailscale](https://tailscale.com/) + tmux/herdr
+3. [Kimi.ai](https://www.kimi.ai)
+4. [Codex remote control](https://openai.com/index/work-with-codex-from-anywhere/)
 
 <!--
 Tiempo sugerido: 1:40
@@ -339,10 +312,9 @@ Aterrizar el uso real: ChatGPT/Codex con control remoto y pi agent por SSH ayuda
 
 <span class="kicker">Producto + Comunidad</span>
 
-## Eval v4: ayúdanos a mejorar las preguntas
+## Cómo nos puedes ayudar?
 
-- Preguntas generadas por un agente en el [eval4](https://codeandoguadalajara.github.io/dof-rag-website/es/evals/v4)
-- Usadas para medir el avance del agente
+- Revisa nuestras preguntas del [eval4](https://codeandoguadalajara.github.io/dof-rag-website/es/evals/v4), sugiere alguna
 - Categorías como:
   - Listas completas: espera que la respuesta contenga todos los valores esperados
   - Vigencia y transitorios: observa que las fechas sean validas
