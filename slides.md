@@ -11,30 +11,24 @@ style: |
     font-family: "Helvetica Neue", Arial, sans-serif;
     position: relative;
   }
-  section::after {
+  section::before {
     content: "";
     position: absolute;
-    top: 18px;
-    right: 24px;
+    top: 14px;
+    right: 18px;
     z-index: 10;
-    width: 72px;
-    height: 72px;
-    padding: 5px;
+    width: 86px;
+    height: 86px;
+    padding: 6px;
     box-sizing: border-box;
     background: #fff url("images/repo-qr.svg") center / contain no-repeat;
     border-radius: 4px;
   }
-  .repo-qr-title {
-    position: absolute;
-    top: 18px;
-    right: 24px;
-    z-index: 10;
-    width: 72px;
-    height: 72px;
-    padding: 5px;
-    box-sizing: border-box;
-    background: #fff;
-    border-radius: 4px;
+  section.title {
+    background-image: url("images/slide01.png");
+    background-position: right center;
+    background-repeat: no-repeat;
+    background-size: 400px auto;
   }
   h1 { color: #b3452a; }
   h2 { color: #333; }
@@ -49,6 +43,7 @@ style: |
 
 <!-- _footer: "" -->
 <!-- _paginate: false -->
+<!-- _class: title -->
 
 <span class="kicker">PyLatam 2026</span>
 
@@ -58,10 +53,6 @@ Lecciones construyendo sistemas de IA open source · capítulo 2
 
 **Joaquín Bravo Contreras**
 Codeando Guadalajara · DOF–RAG
-
-![bg right:30% w:400](images/slide01.png)
-
-<img class="repo-qr-title" src="images/repo-qr.svg" alt="Repositorio DOF-RAG" />
 
 Archivo computacional abierto — México · 1999–2026
 
