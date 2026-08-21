@@ -13,7 +13,12 @@ style: |
   h1 { color: #b3452a; }
   h2 { color: #333; }
   .kicker { color: #b3452a; font-size: 0.7em; text-transform: uppercase; letter-spacing: 0.12em; }
-  table { margin: 0 auto; }
+  table { margin: 0 auto; font-size: 0.72em; }
+  th, td { padding: 0.25em 0.6em; }
+  blockquote { font-size: 0.78em; margin: 0.5em 0; padding: 0.2em 0.8em; }
+  pre { font-size: 0.7em; }
+  section.compact { font-size: 26px; }
+  section.compact img { display: block; margin: 0.3em auto; }
 ---
 
 <!-- _footer: "" -->
@@ -216,16 +221,15 @@ Explicar BM25 como un contador sofisticado que premia coincidencias raras: títu
 ---
 
 <!-- _footer: Benchmark híbrido · PR #59 y corrida reproducible en notas -->
+<!-- _class: compact -->
 
 <span class="kicker">Evidencia · Eval propio</span>
 
 ## En nuestro dominio, híbrido superó a cada componente
 
-**MRR × 100: +4.5 pts sobre BM25**
+![w:560](images/slide09-chart.png)
 
-BM25 aporta exactitud; los vectores, paráfrasis. La fusión *weighted* α=0.5 combinó ambos errores.
-
-> No elegimos por moda: medimos preguntas del dominio.
+BM25 aporta exactitud; los vectores, paráfrasis. La fusión *weighted* α=0.5 combinó ambos errores (**+4.5 pts sobre BM25**). No elegimos por moda: medimos preguntas del dominio.
 
 <!--
 Tiempo sugerido: 1:50
@@ -409,6 +413,7 @@ Hacer el llamado concreto. Abrir Eval v4, elegir una pregunta que la persona ent
 ---
 
 <!-- _footer: "" -->
+<!-- _class: compact -->
 
 <span class="kicker">Qué sigue</span>
 
@@ -425,7 +430,7 @@ Hacer el llamado concreto. Abrir Eval v4, elegir una pregunta que la persona ent
 codeandoguadalajara.github.io/dof-rag-website/es/evals/v4/
 github.com/CodeandoGuadalajara/dof-rag
 
-### Preguntas
+**Preguntas**
 
 <!--
 Tiempo sugerido: 1:15 + preguntas
