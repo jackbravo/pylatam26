@@ -9,6 +9,32 @@ footer: DOF–RAG · PyLatam 2026
 style: |
   section {
     font-family: "Helvetica Neue", Arial, sans-serif;
+    position: relative;
+  }
+  section::after {
+    content: "";
+    position: absolute;
+    top: 18px;
+    right: 24px;
+    z-index: 10;
+    width: 72px;
+    height: 72px;
+    padding: 5px;
+    box-sizing: border-box;
+    background: #fff url("images/repo-qr.svg") center / contain no-repeat;
+    border-radius: 4px;
+  }
+  .repo-qr-title {
+    position: absolute;
+    top: 18px;
+    right: 24px;
+    z-index: 10;
+    width: 72px;
+    height: 72px;
+    padding: 5px;
+    box-sizing: border-box;
+    background: #fff;
+    border-radius: 4px;
   }
   h1 { color: #b3452a; }
   h2 { color: #333; }
@@ -34,6 +60,8 @@ Lecciones construyendo sistemas de IA open source · capítulo 2
 Codeando Guadalajara · DOF–RAG
 
 ![bg right:30% w:400](images/slide01.png)
+
+<img class="repo-qr-title" src="images/repo-qr.svg" alt="Repositorio DOF-RAG" />
 
 Archivo computacional abierto — México · 1999–2026
 
@@ -239,7 +267,7 @@ Usar la taxonomía de Doug Turnbull para desambiguar ‘búsqueda agéntica’. 
 
 <span class="kicker">Agente acotado</span>
 
-## Nuestro agente explora; el contrato decide si puede responder
+## Qué hace nuestro harness?
 
 **Pregunta** (intención + fecha) → **Plan** (qué falta saber) → **Buscar** (lexical · vector · leer) → **Respuesta** (sólo citas leídas)
 
